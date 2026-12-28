@@ -45,17 +45,14 @@ Lightweight per-app internet control for Windows and Android.
 Your internet, guarded.
 `Rust` · `C#/WPF` · `Windows`
 
-### [GitNexus](https://github.com/AsterLywin/GitNexus) — Git intelligence for VS Code
-Local-first Git intelligence extension: commit graph, repository state
-model, pull-request layer and an AI context engine.
-`TypeScript` · `VS Code`
+### [Bedrock Nexus](https://github.com/BedrockNexusLauncher/BedrockNexusLauncher) — Minecraft Bedrock launcher
+Launcher for Minecraft Bedrock (GDK) on Windows, with 12 locales
+including Persian RTL.
+`Go` · `Wails` · `React` · `Windows`
 
 ### [Nora](https://github.com/AsterLywin/Nora) — AI novel translator
 Online tool for fluent, creative novel translation powered by Google Gemini.
 `JavaScript` · `Gemini API`
-
-Also maintaining the [Bedrock Nexus launcher](https://github.com/BedrockNexusLauncher/BedrockNexusLauncher),
-a Minecraft Bedrock launcher with 12 locales including Persian RTL.
 
 ---
 
